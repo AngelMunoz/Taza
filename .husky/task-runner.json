@@ -1,0 +1,14 @@
+{
+  "$schema": "https://alirezanet.github.io/Husky.Net/schema.json",
+  "tasks": [
+    {
+      "name": "Format Codebase",
+      "command": "bash",
+      "args": ["-c", "dotnet fantomas src tests"],
+      "windows": {
+        "command": "cmd",
+        "args": ["/c", "dotnet fantomas src tests"]
+      }
+    }
+  ]
+}
