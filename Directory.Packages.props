@@ -1,0 +1,19 @@
+<Project>
+
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- UI (Goo / FunGoo) -->
+    <PackageVersion Include="FunGoo.Metro" Version="0.10.0" />
+    <PackageVersion Include="FunGoo.Mvu" Version="0.10.0" />
+    <!-- Data -->
+    <PackageVersion Include="JDeck" Version="2.0.0" />
+    <PackageVersion Include="Migrondi.Core" Version="2.0.1" />
+    <!-- Ergonomics / error handling -->
+    <PackageVersion Include="IcedTasks" Version="0.11.10" />
+    <PackageVersion Include="FsToolkit.ErrorHandling" Version="5.2.0" />
+  </ItemGroup>
+
+</Project>

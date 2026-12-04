@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Taza.Core/Taza.Core.fsproj" />
+    <Project Path="src/Taza.Client/Taza.Client.fsproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <!-- No win-arm64 Goo natives exist yet; run as x64 on ARM64 Windows. -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Taza.Core\Taza.Core.fsproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FunGoo.Metro" />
+    <PackageReference Include="FunGoo.Mvu" />
+    <PackageReference Include="IcedTasks" />
+    <PackageReference Include="FsToolkit.ErrorHandling" />
+  </ItemGroup>
+
+</Project>

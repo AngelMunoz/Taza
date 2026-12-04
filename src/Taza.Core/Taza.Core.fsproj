@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Library.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="JDeck" />
+    <PackageReference Include="Migrondi.Core" />
+    <PackageReference Include="IcedTasks" />
+    <PackageReference Include="FsToolkit.ErrorHandling" />
+  </ItemGroup>
+
+</Project>
