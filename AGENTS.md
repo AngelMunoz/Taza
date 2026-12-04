@@ -16,6 +16,17 @@ Projects:
 - No essay-style prose in chat, docs, or comments, unless the user asks for it.
 - Use lists for steps and facts.
 
+## Setup
+
+First commands in a fresh checkout, in this order:
+
+1. `dotnet tool restore`
+2. `dotnet build`
+
+These two must always work. If one fails, that failure is the first problem to fix.
+
+Also run `dotnet test`. It is worth running, but it is not mandatory: tests may fail, and a test failure alone does not mean the setup is broken.
+
 ## General rules
 
 - These files give guidance only. Do not put plans, roadmaps, status, or facts that go stale as the code evolves in an `AGENTS.md` file.
