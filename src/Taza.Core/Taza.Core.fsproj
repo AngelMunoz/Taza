@@ -14,6 +14,7 @@
     <PackageReference Include="Migrondi.Core" />
     <PackageReference Include="IcedTasks" />
     <PackageReference Include="FsToolkit.ErrorHandling" />
+    <PackageReference Include="Serilog" />
   </ItemGroup>
 
 </Project>
